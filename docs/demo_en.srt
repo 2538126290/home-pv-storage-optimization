@@ -1,0 +1,85 @@
+1
+00:00:00,420 --> 00:00:10,771
+At dawn, the first sunlight reaches the rooftops of Taiyuan. A day of household
+electricity use begins.
+
+2
+00:00:11,321 --> 00:00:17,961
+But how much solar PV should we install? And how large should the battery be?
+
+3
+00:00:18,661 --> 00:00:27,841
+We seek answers using 8,760 hours of weather data, synthetic household demand, and
+public measured load records.
+
+4
+00:00:30,420 --> 00:00:40,924
+As the sun rises, PV panels generate power. Roof tilt, solar position and temperature
+all affect their output.
+
+5
+00:00:41,474 --> 00:00:50,486
+We model a south-facing roof tilted at 30 degrees and balance energy among PV, the grid,
+household demand and batteries.
+
+6
+00:00:51,186 --> 00:00:57,891
+Linear programming then finds the capacity combination with the lowest annualized cost.
+
+7
+00:01:00,420 --> 00:01:08,868
+The result is surprising: optimal PV capacity is 2.27 kW, while optimal battery capacity
+is zero.
+
+8
+00:01:09,418 --> 00:01:17,660
+Compared with grid-only supply, annualized cost drops by 24.2%. Initial investment is
+about 7,948 yuan.
+
+9
+00:01:18,360 --> 00:01:27,906
+Simple payback is just under six years. Under these price assumptions, additional
+battery benefits do not cover its cost.
+
+10
+00:01:30,420 --> 00:01:36,809
+However, as battery prices fall, the outcome changes.
+
+11
+00:01:37,359 --> 00:01:45,984
+At an assumed battery price of 350 yuan per kWh, optimal storage capacity rises to 7.92
+kWh.
+
+12
+00:01:46,684 --> 00:01:57,890
+Energy stored during the day is released in the evening. Five cost scenarios show how
+investment decisions change.
+
+13
+00:02:00,420 --> 00:02:08,377
+Household electricity use has its own rhythm. Morning and evening peaks vary from day to
+day.
+
+14
+00:02:08,927 --> 00:02:16,908
+We forecast the next day using seven days of historical demand, comparing five methods
+on the same test period.
+
+15
+00:02:17,608 --> 00:02:27,902
+Ridge performs best on synthetic load. On measured data, LSTM reduces MAE by about 23%
+versus the previous-day baseline.
+
+16
+00:02:30,420 --> 00:02:36,231
+But does a more accurate forecast always mean lower electricity bills?
+
+17
+00:02:36,781 --> 00:02:45,343
+A 54-day backtest gives us the answer: the real-time self-consumption policy achieves a
+lower net electricity bill.
+
+18
+00:02:46,043 --> 00:02:57,894
+That is why forecast accuracy and operating value must both be tested. Code, data and
+the interactive dashboard are public and reproducible.
