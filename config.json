@@ -6,8 +6,15 @@
   "battery_max_kwh": 15,
   "battery_duration_h": 2,
   "battery_efficiency": 0.95,
-  "monthly_tier_limits_kwh": [170, 260],
-  "tariffs_yuan_kwh": [0.477, 0.527, 0.777],
+  "monthly_tier_limits_kwh": [
+    170,
+    260
+  ],
+  "tariffs_yuan_kwh": [
+    0.477,
+    0.527,
+    0.777
+  ],
   "export_yuan_kwh": 0.15,
   "pv_capex_yuan_kw": 3500,
   "battery_capex_yuan_kwh": 1400,
@@ -16,5 +23,27 @@
   "pv_life_years": 20,
   "battery_life_years": 10,
   "pv_om_fraction": 0.01,
-  "battery_om_fraction": 0.005
+  "battery_om_fraction": 0.005,
+  "latitude": 37.87,
+  "longitude": 112.55,
+  "roof_tilt_deg": 30,
+  "roof_azimuth_deg": 180,
+  "ground_albedo": 0.2,
+  "assumed_wind_m_s": 1,
+  "pv_temperature_coeff": -0.004,
+  "pv_ac_loss_factor": 0.86,
+  "sensitivity_battery_prices": [
+    350,
+    550,
+    750,
+    1000,
+    1400
+  ],
+  "sensitivity_export_prices": [
+    0.0,
+    0.15,
+    0.3
+  ],
+  "dispatch_pv_kw": 3.5,
+  "dispatch_battery_kwh": 7.0
 }

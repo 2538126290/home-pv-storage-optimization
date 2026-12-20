@@ -1,0 +1,12 @@
+{
+  "train_days": 250,
+  "validation_days": 54,
+  "test_days": 54,
+  "validation_start": "2023-09-15",
+  "test_start": "2023-11-08",
+  "epochs": 60,
+  "ridge_alpha": 100,
+  "observed_test_hours": 1296,
+  "scaler_mean_kw": 0.5416805551477096,
+  "scaler_std_kw": 0.3435919887862572
+}

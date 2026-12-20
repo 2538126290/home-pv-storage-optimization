@@ -1,0 +1,12 @@
+{
+  "train_days": 251,
+  "validation_days": 54,
+  "test_days": 54,
+  "validation_start": "2008-09-15",
+  "test_start": "2008-11-08",
+  "epochs": 19,
+  "ridge_alpha": 100,
+  "observed_test_hours": 1290,
+  "scaler_mean_kw": 1.0055084195235788,
+  "scaler_std_kw": 0.8850414612526183
+}
