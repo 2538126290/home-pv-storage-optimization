@@ -6,7 +6,7 @@
 
 基于 NASA POWER 气象数据，使用 pvlib 建立屋顶光伏出力模型，PyPSA 联合求解家庭光伏与电池容量，结合逐月阶梯电价分析经济性。进一步评估日前负荷预测在合成与实测数据上的效果，以及预测驱动储能控制的实际运行成本。
 
-**[一页技术报告](docs/technical_report.pdf) · [三分钟演示视频](docs/demo.mp4) · [简历描述](docs/resume.md) · [交互分析页](results/dashboard.html)**（下载 HTML 后双击即可离线打开）
+**[在线交互演示](https://2538126290.github.io/home-pv-storage-optimization/) · [一页技术报告](docs/technical_report.pdf) · [三分钟演示视频](docs/demo.mp4) · [简历描述](docs/resume.md) · [交互分析页](results/dashboard.html)**（下载 HTML 后双击即可离线打开）
 
 ![交互仪表板预览](docs/dashboard_preview.png)
 
