@@ -1,0 +1,20 @@
+{
+  "seed": 42,
+  "annual_load_kwh": 4800,
+  "pv_derating": 0.82,
+  "pv_max_kw": 8,
+  "battery_max_kwh": 15,
+  "battery_duration_h": 2,
+  "battery_efficiency": 0.95,
+  "monthly_tier_limits_kwh": [170, 260],
+  "tariffs_yuan_kwh": [0.477, 0.527, 0.777],
+  "export_yuan_kwh": 0.15,
+  "pv_capex_yuan_kw": 3500,
+  "battery_capex_yuan_kwh": 1400,
+  "sensitivity_battery_yuan_kwh": 350,
+  "discount_rate": 0.05,
+  "pv_life_years": 20,
+  "battery_life_years": 10,
+  "pv_om_fraction": 0.01,
+  "battery_om_fraction": 0.005
+}
